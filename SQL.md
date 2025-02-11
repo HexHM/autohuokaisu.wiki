@@ -1,6 +1,11 @@
 # Asetukset
 palvelimella on seuraavat asetukset:
 
+Miten pgAdminilla saadaan classic layout
+**FILE** -> **Preferences** -> ** Miscellaneous - User Interface** -> **Workspace pitää vaihtaa Classic näkymään**
+![image](https://github.com/user-attachments/assets/6dc206be-7e6f-4712-af2f-17745d1ad663)
+
+
 ```
 Installation Directory: C:\Program Files\PostgreSQL\17
 Server Installation Directory: C:\Program Files\PostgreSQL\17
